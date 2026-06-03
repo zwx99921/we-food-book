@@ -12,11 +12,11 @@
 
 ## 相关仓库
 
-| 模块    | 仓库地址                                            | 访问端口                    |
-|:------|:------------------------------------------------|:------------------------|
-| 后端服务  | https://github.com/zwx99921/food-book-server    | `http://localhost:8080` |
-| 用户端前端 | https://github.com/zwx99921/food-book-front-vue | `http://localhost:9527` |
-| 管理后台  | https://github.com/zwx99921/food-book-admin-vue | `http://localhost:9528` |
+| 模块    | 仓库地址                                              | 访问端口                    |
+|:------|:--------------------------------------------------|:------------------------|
+| 后端服务  | https://github.com/zwx99921/we-food-book          | `http://localhost:8080` |
+| 用户端前端 | https://github.com/zwx99921/we-food-book-front-ui | `http://localhost:9527` |
+| 管理后台  | https://github.com/zwx99921/we-food-book-admin-ui | `http://localhost:9528` |
 
 ## 技术栈
 
