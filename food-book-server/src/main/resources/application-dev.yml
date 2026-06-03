@@ -1,0 +1,64 @@
+spring:
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      url: jdbc:mysql://localhost:3306/food_book?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      username: root
+      password: root
+      # 连接池配置
+      initial-size: 5
+      min-idle: 5
+      max-active: 20
+      max-wait: 60000
+      time-between-eviction-runs-millis: 60000
+      min-evictable-idle-time-millis: 300000
+      validation-query: SELECT 1
+      test-while-idle: true
+      test-on-borrow: false
+      test-on-return: false
+
+      # 监控配置
+      web-stat-filter:
+        enabled: true
+      stat-view-servlet:
+        enabled: true
+        url-pattern: /druid/*
+        login-username: admin
+        login-password: admin
+
+  # 文件上传配置
+  servlet:
+    multipart:
+      max-file-size: 10MB # 单张图片最大10MB
+      max-request-size: 50MB # 一次最多传5张10MB的图片
+      enabled: true # 开启上传功能
+
+
+# MyBatisPlus配置
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# jwt 配置
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationAndValidation2026SecureKeyForHS512Algorithm!!
+  expiration: 7200
+  header: Authorization
+  token-prefix: "Bearer "
+
+# 文件上传配置
+file:
+  upload:
+    path: uploads/
+    avatar-admin: uploads/avatar/admin/
+    avatar-user: uploads/avatar/user/
+    banner: uploads/banner/
+    article: uploads/article/
+    ingredient: uploads/ingredient/
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.we.mapper: ERROR
