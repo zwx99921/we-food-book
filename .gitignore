@@ -39,3 +39,5 @@ build/
 
 .idea/**
 uploads/**
+
+!docker/food-book-server/target

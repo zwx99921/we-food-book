@@ -35,6 +35,8 @@ CREATE TABLE `admin`  (
   INDEX `idx_is_deleted`(`is_deleted` ASC) USING BTREE
 ) ENGINE = InnoDB AUTO_INCREMENT = 1 CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci COMMENT = '管理员表' ROW_FORMAT = Dynamic;
 
+INSERT INTO `admin`(`username`,`password`,`nickname`,`avatar_url`) VALUES('admin','$2a$10$fkI4Ve3stI.zsL3OPSIOfen7O/rNE5HgTdDGG.Hy/nbJPTQKIRSBu','超级管理员','');
+
 -- ----------------------------
 -- Table structure for background_image
 -- ----------------------------
