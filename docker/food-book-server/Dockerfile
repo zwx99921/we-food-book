@@ -1,10 +1,5 @@
 # 创建镜像
-FROM eclipse-temurin:8-jre-alpine
-
-# 设置时区
-RUN apk add --no-cache tzdata wget && \
-    cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime && \
-    echo "Asia/Shanghai" > /etc/timezone
+FROM openjdk:8u342-jre
 
 # 设置工作目录
 WORKDIR /app
